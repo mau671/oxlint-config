@@ -1,0 +1,32 @@
+{
+  "name": "@mau671/oxlint-config",
+  "version": "0.1.0",
+  "description": "Shared Oxlint config extending @cloudflare/oxlint-config with custom REST and route filename rules.",
+  "license": "MIT",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.js"
+    },
+    "./rules": "./rules/index.js"
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "rules"
+  ],
+  "engines": {
+    "node": "^22.18.0 || >=24"
+  },
+  "scripts": {
+    "test": "node --test test/rules.test.mjs"
+  },
+  "dependencies": {
+    "@cloudflare/oxlint-config": "^0.3.0"
+  },
+  "peerDependencies": {
+    "oxlint": "^1.97.0",
+    "tsrs": "^7.1.0"
+  }
+}
